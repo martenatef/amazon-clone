@@ -1,0 +1,17 @@
+.cart-card .card-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.cart-card .card-text {
+  font-size: 0.9rem;
+}
+
+.cart-card .btn-outline-danger {
+  transition: all 0.3s ease;
+}
+
+.cart-card .btn-outline-danger:hover {
+  background-color: #dc3545;
+  color: white;
+}

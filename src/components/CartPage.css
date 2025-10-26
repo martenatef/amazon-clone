@@ -1,0 +1,17 @@
+.card-img-top {
+  height: 200px;             /* ارتفاع ثابت للصورة */
+  object-fit: contain;       /* تمنع التمدد الغريب */
+  padding: 10px;             /* مسافة من الحواف */
+  border-radius: 10px;       /* زوايا ناعمة للصورة */
+  background-color: #ffffff; /* لون خفيف خلف الصورة */
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.card-text:last-child {
+  margin-top: auto;
+}
